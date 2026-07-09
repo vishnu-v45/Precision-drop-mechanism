@@ -261,7 +261,7 @@ The framework is generic and can easily be extended to different mechanism dimen
 
 # Author
 
-**Vishnu Vardhan Ramagowni**
+**Vishnu Vardhan Gowd Ramagowni**
 
 Mechanical & Aerospace Engineering
 
